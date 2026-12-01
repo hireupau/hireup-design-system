@@ -1,0 +1,33 @@
+/* The trigger is a native <button>. */
+:where(.ds-select) {
+  display: flex;
+  flex-direction: column;
+  gap: 0.25em;
+}
+
+:where(.ds-select-trigger) {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.5em;
+  min-width: 10em;
+}
+
+:where(.ds-select-icon, .ds-select-item-indicator) {
+  display: flex;
+}
+
+:where(.ds-select-popup) {
+  min-width: var(--anchor-width);
+  max-height: var(--available-height);
+  padding: 0.25em;
+  overflow-y: auto;
+}
+
+:where(.ds-select-list) {
+  outline: 0;
+}
+
+:where(.ds-select-item) {
+  justify-content: space-between;
+}

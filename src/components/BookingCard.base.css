@@ -1,0 +1,26 @@
+/* Photo, text, action in a row. */
+:where(.ds-booking-card) {
+  display: flex;
+  align-items: center;
+  gap: 1em;
+}
+
+:where(.ds-booking-card-content) {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  gap: 0.25em;
+  min-width: 0;
+}
+
+:where(.ds-booking-card-when, .ds-booking-card-title) {
+  margin: 0;
+}
+
+:where(.ds-booking-card-when) {
+  color: GrayText;
+}
+
+:where(.ds-booking-card-action) {
+  flex: none;
+}

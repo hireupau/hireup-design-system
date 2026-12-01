@@ -1,0 +1,25 @@
+.ds-card {
+  padding: var(--space-6);
+  border: var(--border-width) solid transparent;
+  border-radius: var(--radius-xl);
+  background: var(--color-surface);
+  color: var(--color-text);
+}
+
+.ds-card[data-radius='lg'] {
+  border-radius: var(--radius-lg);
+}
+
+.ds-card[data-variant='raised'] {
+  box-shadow: var(--shadow-sm);
+}
+
+.ds-card[data-variant='pending'] {
+  border-style: dashed;
+  border-color: var(--color-text-subtle);
+  background: var(--color-surface-sunken);
+}
+
+.ds-card[data-variant='tint'] {
+  background: var(--color-accent-subtle);
+}

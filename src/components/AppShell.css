@@ -1,0 +1,137 @@
+.ds-app-shell {
+  position: relative;
+  --ds-shell-nav: 4.75rem;
+  --ds-shell-panel: 23rem; /* 368px */
+  --ds-shell-page: 48rem; /* 768px */
+
+  display: block;
+  min-height: 100vh;
+  padding: var(--space-2);
+}
+
+.ds-app-shell-nav {
+  position: fixed;
+  top: var(--space-2);
+  left: var(--space-2);
+  z-index: 10;
+}
+
+.ds-app-shell-main {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-16);
+  --ds-shell-width: min(var(--ds-shell-page), 100% - 2 * (var(--ds-shell-nav) + var(--space-8)));
+  width: var(--ds-shell-width);
+  max-width: none;
+  /* A real length rather than auto, so the move to the left can animate. */
+  margin: 0 0 0 calc((100% - var(--ds-shell-width)) / 2);
+  padding: 120px 0 96px;
+  transition:
+    margin var(--duration-slow) var(--ease-smooth),
+    width var(--duration-slow) var(--ease-smooth);
+}
+
+/* With a panel open, the page sits beside the nav, clear of the panel. */
+.ds-app-shell[data-panel] .ds-app-shell-main {
+  --ds-shell-width: min(var(--ds-shell-page), 100% - var(--ds-shell-nav) - var(--ds-shell-panel) - 2 * var(--space-16));
+  /* Centred in the space between the nav rail and the panel. */
+  margin-left: calc(var(--ds-shell-nav) + (100% - var(--ds-shell-nav) - var(--ds-shell-panel) - var(--ds-shell-width)) / 2);
+}
+
+.ds-app-shell-fab {
+  position: fixed;
+  right: var(--space-8);
+  bottom: var(--space-8);
+  z-index: 10;
+  transition: right var(--duration-slow) var(--ease-smooth);
+}
+
+/* Panel motion. Opening slides it in from the right; closing slides it out.
+   Swapping one panel for another keeps the panel still and fades the content. */
+.ds-app-shell-panel .ds-side-panel {
+  animation: none;
+}
+
+.ds-app-shell-panel[data-entering] .ds-side-panel {
+  animation: ds-app-shell-panel-in var(--duration-slow) var(--ease-smooth) both;
+}
+
+.ds-app-shell-panel[data-leaving] .ds-side-panel {
+  animation: ds-app-shell-panel-out calc(var(--duration-slow) * 0.7) var(--ease-in) both;
+  pointer-events: none;
+}
+
+/* Always on, so it plays once when a panel's content mounts and doesn't
+   restart when the slide-in finishes and data-entering is removed. */
+.ds-app-shell-panel .ds-side-panel > * {
+  animation: ds-app-shell-content-in 260ms var(--ease-smooth) both;
+}
+
+@keyframes ds-app-shell-panel-in {
+  from {
+    opacity: 0;
+    transform: translateX(calc(100% + var(--space-4)));
+  }
+}
+
+@keyframes ds-app-shell-panel-out {
+  to {
+    opacity: 0;
+    transform: translateX(calc(100% + var(--space-4)));
+  }
+}
+
+@keyframes ds-app-shell-content-in {
+  from {
+    opacity: 0;
+    transform: translateY(6px);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .ds-app-shell-main,
+  .ds-app-shell-fab {
+    transition: none;
+  }
+
+  .ds-app-shell-panel .ds-side-panel,
+  .ds-app-shell-panel .ds-side-panel > * {
+    animation: none !important;
+  }
+}
+
+.ds-app-shell[data-panel] .ds-app-shell-fab {
+  right: calc(var(--ds-shell-panel) + var(--space-8) + var(--space-2));
+}
+
+@media (max-width: 64rem) {
+  .ds-app-shell-main,
+  .ds-app-shell[data-panel] .ds-app-shell-main {
+    width: auto;
+    margin-left: calc(var(--ds-shell-nav) + var(--space-6));
+    margin-right: var(--space-4);
+  }
+}
+
+.ds-app-shell[data-layout='wide'] {
+  --ds-shell-page: 71rem;
+}
+.ds-app-shell[data-layout='full'] {
+  box-sizing: border-box;
+  height: 100vh;
+  min-height: 0;
+  overflow: hidden;
+}
+.ds-app-shell[data-layout='full'] .ds-app-shell-main {
+  width: auto;
+  height: calc(100vh - 2 * var(--space-2));
+  margin: 0 0 0 calc(var(--ds-shell-nav) + var(--space-2));
+  padding: 0;
+}
+/* Side panels scroll without a visible scrollbar. */
+.ds-app-shell-panel .ds-side-panel {
+  scrollbar-width: none;
+}
+.ds-app-shell-panel .ds-side-panel::-webkit-scrollbar {
+  display: none;
+}

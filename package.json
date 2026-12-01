@@ -1,0 +1,42 @@
+{
+  "name": "hireup-design-system",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "dev": "vite",
+    "build": "tsc -b && vite build",
+    "typecheck": "tsc --noEmit",
+    "tokens": "node scripts/tokens.mjs",
+    "build:ds": "node scripts/build-ds-bundle.mjs",
+    "theme": "node scripts/theme.mjs",
+    "claude-ds": "node scripts/claude-ds.mjs",
+    "reset": "node scripts/reset.mjs",
+    "styling": "node scripts/styling.mjs",
+    "shots": "node scripts/shots.mjs",
+    "check:blank": "node scripts/system-record.mjs check",
+    "demo:update": "node scripts/demo-update.mjs"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "private": "true",
+  "dependencies": {
+    "@base-ui/react": "~1.9.0",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.5",
+    "@types/react": "^19.3.0",
+    "@types/react-dom": "^19.3.0",
+    "@vitejs/plugin-react": "^6.1.2",
+    "pixelmatch": "^8.0.0",
+    "playwright": "^1.64.1",
+    "pngjs": "^7.0.0",
+    "typescript": "^7.0.2",
+    "vite": "^8.3.4"
+  }
+}

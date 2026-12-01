@@ -1,0 +1,8 @@
+:where(.ds-popover) {
+  max-width: 20rem;
+  padding: 1em;
+}
+
+:where(.ds-popover-title, .ds-popover-description) {
+  margin: 0;
+}

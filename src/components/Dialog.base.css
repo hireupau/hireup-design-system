@@ -1,0 +1,58 @@
+:where(.ds-dialog-backdrop) {
+  position: fixed;
+  inset: 0;
+  z-index: 100;
+  background: rgb(0 0 0 / 0.4);
+}
+
+:where(.ds-dialog-viewport) {
+  position: fixed;
+  inset: 0;
+  z-index: 100;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 1em;
+}
+
+:where(.ds-dialog) {
+  position: relative;
+  width: 100%;
+  max-width: 28rem;
+  max-height: 100%;
+  overflow-y: auto;
+  padding: 1.5em;
+  background: Canvas;
+  color: CanvasText;
+  border: 1px solid GrayText;
+}
+
+:where(.ds-dialog[data-size='sm']) {
+  max-width: 22rem;
+}
+
+:where(.ds-dialog[data-size='lg']) {
+  max-width: 40rem;
+}
+
+:where(.ds-dialog-title) {
+  margin: 0 2em 0.5em 0;
+}
+
+:where(.ds-dialog-description) {
+  margin: 0;
+}
+
+:where(.ds-dialog-footer) {
+  display: flex;
+  justify-content: flex-end;
+  gap: 0.5em;
+  margin-top: 1.5em;
+}
+
+:where(.ds-dialog-close) {
+  position: absolute;
+  top: 0.75em;
+  right: 0.75em;
+  display: flex;
+}

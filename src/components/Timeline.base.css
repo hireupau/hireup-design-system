@@ -1,0 +1,58 @@
+/* An ordered list of days; each has a date badge and a column of cards. */
+:where(.ds-timeline) {
+  display: flex;
+  flex-direction: column;
+  gap: 2em;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+:where(.ds-timeline-day) {
+  display: grid;
+  grid-template-columns: 3.5em 1fr;
+  gap: 1em;
+}
+
+:where(.ds-timeline-day-body, .ds-timeline-day-items) {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5em;
+  min-width: 0;
+}
+
+:where(.ds-timeline-day-label) {
+  margin: 0;
+  font-size: 1em;
+}
+
+:where(.ds-date-badge) {
+  display: inline-flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  width: 3.5em;
+  height: 3.5em;
+  border: 1px solid GrayText;
+  border-radius: 50%;
+  line-height: 1;
+}
+
+:where(.ds-date-badge[data-today]) {
+  background: CanvasText;
+  color: Canvas;
+}
+
+:where(.ds-date-badge-weekday) {
+  font-size: 0.65em;
+  text-transform: uppercase;
+}
+
+:where(.ds-visually-hidden) {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}

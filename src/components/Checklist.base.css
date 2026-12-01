@@ -1,0 +1,14 @@
+:where(.ds-checklist) {
+  display: flex;
+  flex-direction: column;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+:where(.ds-checklist-item) {
+  display: flex;
+  align-items: flex-start;
+}
+:where(.ds-checklist-icon) {
+  flex-shrink: 0;
+}

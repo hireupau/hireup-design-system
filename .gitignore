@@ -1,0 +1,9 @@
+node_modules
+dist
+tsconfig.tsbuildinfo
+# Sync scratch; .sync/snapshot.json is shared state and is committed.
+.sync/*
+!.sync/snapshot.json
+# Shots that failed the comparison; the baseline (light.png, dark.png) is committed.
+shots/current-*.png
+shots/diff-*.png

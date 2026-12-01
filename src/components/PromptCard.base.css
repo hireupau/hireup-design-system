@@ -1,0 +1,21 @@
+/* Icon, text, button in a row. */
+:where(.ds-prompt-card) {
+  display: flex;
+  align-items: center;
+  gap: 1em;
+  padding: 1em;
+  border: 1px solid GrayText;
+}
+
+:where(.ds-prompt-card-text) {
+  flex: 1;
+  min-width: 0;
+}
+
+:where(.ds-prompt-card-title, .ds-prompt-card-description) {
+  margin: 0;
+}
+
+:where(.ds-prompt-card-description) {
+  color: GrayText;
+}

@@ -1,0 +1,41 @@
+.ds-booking-card {
+  display: flex;
+  align-items: center;
+  gap: var(--space-4);
+}
+
+.ds-booking-card[data-featured] {
+  gap: var(--space-5);
+}
+
+.ds-booking-card-content {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  gap: var(--space-1);
+  min-width: 0;
+}
+
+.ds-booking-card-when {
+  margin: 0;
+  color: var(--color-text-muted);
+  font-size: var(--text-sm);
+  line-height: var(--leading-normal);
+}
+
+.ds-booking-card-title {
+  margin: 0;
+  color: var(--color-text);
+  font-size: var(--text-lg);
+  font-weight: var(--weight-medium);
+  line-height: var(--leading-normal);
+  letter-spacing: -0.01em;
+}
+
+/* Featured: the card-title style, in the heading font. */
+.ds-booking-card[data-featured] .ds-booking-card-title {
+  font-family: var(--font-heading);
+  font-size: var(--text-xl);
+  font-weight: var(--weight-regular);
+  letter-spacing: 0.01em;
+}

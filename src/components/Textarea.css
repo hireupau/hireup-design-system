@@ -1,0 +1,47 @@
+/* Same look as Input: white, outlined, 8px corners, an accent border and halo on focus. */
+.ds-textarea {
+  min-height: var(--control-height-lg);
+  padding: var(--space-3) var(--space-4);
+  background: var(--color-surface);
+  border: var(--border-width) solid var(--color-border-strong);
+  border-radius: var(--radius-md);
+  color: var(--color-text);
+  font-size: var(--text-sm);
+  line-height: var(--leading-normal);
+  resize: vertical;
+  transition:
+    border-color var(--duration-fast) var(--ease-out),
+    box-shadow var(--duration-fast) var(--ease-out);
+}
+
+.ds-textarea[data-auto-grow] {
+  field-sizing: content;
+  resize: none;
+}
+
+.ds-textarea::placeholder {
+  color: var(--color-text-subtle);
+}
+
+.ds-textarea:hover,
+.ds-textarea.is-hover {
+  border-color: var(--color-text-subtle);
+}
+
+.ds-textarea:focus-visible,
+.ds-textarea.is-focus {
+  border-color: var(--color-accent);
+  outline: none;
+  box-shadow: 0 0 0 4px var(--color-accent-subtle);
+}
+
+.ds-textarea[data-invalid] {
+  border-color: var(--color-danger);
+  box-shadow: 0 0 0 4px var(--color-danger-subtle);
+}
+
+.ds-textarea[data-disabled] {
+  background: var(--color-surface-sunken);
+  color: var(--color-text-disabled);
+  cursor: not-allowed;
+}

@@ -1,0 +1,87 @@
+/*
+ * Structural base, always loaded. Together with each component's
+ * Name.base.css, it is everything a component needs to work and be
+ * visible, and nothing more: no tokens, no brand, the browser's own system
+ * colors (Canvas, CanvasText, GrayText, Highlight).
+ *
+ * Every rule is wrapped in :where() so it has zero specificity: any skin
+ * (Name.css, global.css) overrides it without a fight.
+ *
+ * Sticker-sheet note: interactive states are also reachable through the
+ * classes .is-hover, .is-focus and .is-active so a static sheet can show
+ * every state side by side. Never use these classes in product code.
+ */
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+:where(.ds-focus-ring:focus-visible, .ds-focus-ring.is-focus) {
+  outline: 2px solid Highlight;
+  outline-offset: 2px;
+}
+
+/* Floating parts: positioned by Base UI, layered above the page. */
+:where(.ds-positioner) {
+  z-index: 50;
+  outline: 0;
+}
+
+:where(.ds-popup) {
+  background: Canvas;
+  color: CanvasText;
+  border: 1px solid GrayText;
+}
+
+/* Rows in menus and select lists. */
+:where(.ds-list-item) {
+  display: flex;
+  align-items: center;
+  gap: 0.5em;
+  padding: 0.25em 0.5em;
+  cursor: default;
+  outline: 0;
+  user-select: none;
+}
+
+:where(.ds-list-item[data-highlighted], .ds-list-item.is-hover) {
+  background: Highlight;
+  color: HighlightText;
+}
+
+:where(.ds-list-item[data-disabled]) {
+  color: GrayText;
+}
+
+:where(.ds-list-separator) {
+  height: 1px;
+  margin: 0.25em 0;
+  background: GrayText;
+}
+
+:where(.ds-list-label) {
+  padding: 0.25em 0.5em;
+  color: GrayText;
+  font-size: 0.85em;
+}
+
+:where(.ds-menu) {
+  min-width: 10em;
+  padding: 0.25em;
+  outline: 0;
+}
+
+/* Label + control layout shared by checkbox, radio and switch. */
+:where(.ds-choice-label) {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5em;
+  cursor: pointer;
+}
+
+:where(.ds-choice-label:has([data-disabled])) {
+  color: GrayText;
+  cursor: not-allowed;
+}

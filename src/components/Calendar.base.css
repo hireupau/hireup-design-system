@@ -1,0 +1,108 @@
+/* A row of day columns, events positioned by hour; legend, range switcher and sync line as plain rows. */
+:where(.ds-week-calendar) {
+  position: relative;
+  display: grid;
+  grid-template-columns: 3em repeat(7, minmax(0, 1fr));
+  gap: 0.25em;
+}
+
+:where(.ds-week-calendar-hours, .ds-week-calendar-body) {
+  position: relative;
+  height: calc(var(--ds-cal-hours) * 3.5625rem + 1rem);
+}
+
+:where(.ds-week-calendar-hours) {
+  margin-top: 3em;
+}
+
+:where(.ds-week-calendar-hour, .ds-week-calendar-available, .ds-week-calendar-slot, .ds-week-calendar-now) {
+  position: absolute;
+  left: 0;
+  right: 0;
+}
+
+:where(.ds-week-calendar-date) {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  height: 3em;
+}
+
+:where(.ds-week-calendar-date[data-today]) {
+  background: Highlight;
+  color: HighlightText;
+}
+
+:where(.ds-week-calendar-available) {
+  border: 1px dotted GrayText;
+}
+
+:where(.ds-week-calendar-events) {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+:where(.ds-week-calendar-event) {
+  display: flex;
+  flex-direction: column;
+  box-sizing: border-box;
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+  padding: 0.25em;
+  border: 1px solid CanvasText;
+  background: Canvas;
+  font: inherit;
+  font-size: 0.75em;
+  text-align: left;
+}
+
+:where(.ds-week-calendar-event[data-kind='pending'], .ds-week-calendar-event[data-kind='gap']) {
+  border-style: dashed;
+}
+
+:where(.ds-week-calendar-event[data-kind='cancelled'] .ds-week-calendar-event-title) {
+  text-decoration: line-through;
+}
+
+:where(.ds-week-calendar-now) {
+  height: 2px;
+  background: Highlight;
+}
+
+:where(.ds-calendar-legend) {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5em 1em;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+:where(.ds-calendar-legend-item, .ds-date-range, .ds-sync-status, .ds-sync-status-source, .ds-sync-status-updated) {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5em;
+}
+
+:where(.ds-calendar-legend-swatch) {
+  width: 1em;
+  height: 1em;
+  border: 1px solid CanvasText;
+}
+
+:where(.ds-sync-status) {
+  justify-content: space-between;
+  width: 100%;
+  color: GrayText;
+}
+
+:where(.ds-date-range-step) {
+  font: inherit;
+}
+
+:where(.ds-date-range-step svg, .ds-sync-status svg) {
+  width: 1em;
+  height: 1em;
+}

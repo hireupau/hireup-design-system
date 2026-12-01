@@ -1,0 +1,53 @@
+/* Plain lists of facts. */
+:where(.ds-icon-list) {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5em;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+:where(.ds-icon-list-item) {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.5em;
+}
+
+:where(.ds-icon-list-icon svg) {
+  width: 1em;
+  height: 1em;
+}
+
+:where(.ds-key-value-list) {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5em;
+  margin: 0;
+}
+
+:where(.ds-key-value-row) {
+  display: flex;
+  justify-content: space-between;
+  gap: 1em;
+}
+
+:where(.ds-key-value-row dd) {
+  margin: 0;
+}
+
+:where(.ds-labelled-text-label) {
+  margin: 0;
+  font-weight: bold;
+}
+
+:where(.ds-status-note) {
+  display: flex;
+  gap: 0.75em;
+  padding: 0.75em;
+  border: 1px solid GrayText;
+}
+
+:where(.ds-status-note-text, .ds-status-note-label) {
+  margin: 0;
+}

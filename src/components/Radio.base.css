@@ -1,0 +1,34 @@
+:where(.ds-radio-group) {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5em;
+}
+
+/* Base UI renders a <span>: give it a circle so it can be seen. */
+:where(.ds-radio) {
+  display: inline-flex;
+  flex-shrink: 0;
+  align-items: center;
+  justify-content: center;
+  width: 1.1em;
+  height: 1.1em;
+  padding: 0;
+  border: 1px solid CanvasText;
+  border-radius: 50%;
+  background: Canvas;
+}
+
+:where(.ds-radio[data-disabled]) {
+  border-color: GrayText;
+}
+
+:where(.ds-radio-indicator) {
+  width: 0.5em;
+  height: 0.5em;
+  border-radius: 50%;
+  background: CanvasText;
+}
+
+:where(.ds-radio-indicator[data-unchecked]) {
+  display: none;
+}

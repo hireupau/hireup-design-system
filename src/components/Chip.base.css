@@ -1,0 +1,21 @@
+/* An inline rounded label. */
+:where(.ds-chip) {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4em;
+  padding: 0.25em 0.75em;
+  border: 1px solid GrayText;
+  border-radius: 999px;
+}
+
+:where(.ds-chip-icon svg) {
+  width: 1em;
+  height: 1em;
+}
+
+:where(.ds-chip-group) {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5em;
+}

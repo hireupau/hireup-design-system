@@ -1,0 +1,56 @@
+.ds-sheet-backdrop {
+  z-index: var(--z-modal);
+  background: var(--color-overlay);
+  transition: opacity var(--duration-slow) var(--ease-out);
+}
+
+.ds-sheet-backdrop {
+  animation: ds-sheet-fade var(--duration-slow) var(--ease-out);
+}
+
+.ds-sheet-backdrop[data-starting-style],
+.ds-sheet-backdrop[data-ending-style] {
+  opacity: 0;
+}
+
+.ds-sheet {
+  z-index: var(--z-modal);
+  display: flex;
+  flex-direction: column;
+  background: var(--color-surface);
+  color: var(--color-text);
+  outline: none;
+  transition: transform var(--duration-slow) var(--ease-smooth);
+  animation: ds-sheet-up var(--duration-slow) var(--ease-smooth);
+}
+
+.ds-sheet[data-starting-style],
+.ds-sheet[data-ending-style] {
+  transform: translateY(100%);
+}
+
+.ds-sheet-close {
+  top: var(--space-12);
+  right: var(--space-12);
+}
+
+/* Keyframes as well as transitions, so a sheet that is open on mount still slides in. */
+@keyframes ds-sheet-up {
+  from {
+    transform: translateY(100%);
+  }
+}
+
+@keyframes ds-sheet-fade {
+  from {
+    opacity: 0;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .ds-sheet,
+  .ds-sheet-backdrop {
+    animation: none;
+    transition: none;
+  }
+}

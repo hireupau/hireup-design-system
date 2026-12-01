@@ -1,0 +1,13 @@
+{
+  "accent": "#3b5bdb",
+  "neutral": "#8c8c86",
+  "danger": "#d92d20",
+  "success": "#12805c",
+  "warning": "#b54708",
+  "fontSans": "ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif",
+  "fontMono": "ui-monospace, 'SF Mono', Menlo, Consolas, monospace",
+  "fontSize": 14,
+  "radius": 6,
+  "density": "default",
+  "shadow": "subtle"
+}
