@@ -1,0 +1,34 @@
+.ds-empty-state {
+  gap: var(--space-4);
+  padding: var(--space-6);
+  border-radius: var(--radius-xl);
+  background: var(--color-surface);
+}
+
+.ds-empty-state[data-icon] {
+  gap: var(--space-5);
+}
+
+.ds-empty-state-icon {
+  display: grid;
+  place-items: center;
+  flex-shrink: 0;
+  width: 4rem;
+  height: 4rem;
+  border-radius: var(--radius-arch);
+  background: var(--color-bg);
+  color: var(--color-text-muted);
+}
+
+.ds-empty-state-title {
+  margin-bottom: var(--space-1);
+  color: var(--color-text);
+  font-size: var(--text-md);
+  font-weight: var(--weight-medium);
+}
+
+.ds-empty-state-description {
+  color: var(--color-text-muted);
+  font-size: var(--text-sm);
+  line-height: var(--leading-normal);
+}

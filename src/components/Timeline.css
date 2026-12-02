@@ -1,0 +1,97 @@
+.ds-timeline {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-16);
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+/* The line connecting the date badges, ending in a small dot. */
+.ds-timeline::before {
+  content: '';
+  position: absolute;
+  top: 1.75rem;
+  bottom: 0;
+  left: 1.75rem;
+  width: var(--border-width);
+  background: var(--color-border);
+}
+
+.ds-timeline::after {
+  content: '';
+  position: absolute;
+  bottom: -4px;
+  left: calc(1.75rem - 4px);
+  width: 8px;
+  height: 8px;
+  border-radius: var(--radius-full);
+  background: var(--color-border-strong);
+}
+
+.ds-timeline-day {
+  position: relative;
+  display: grid;
+  grid-template-columns: 3.5rem 1fr;
+  gap: 17px;
+}
+
+.ds-timeline-day-body {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2);
+  min-width: 0;
+  padding-top: var(--space-4);
+}
+
+.ds-timeline-day-label {
+  margin: 0;
+  color: var(--color-text);
+  font-size: var(--text-lg);
+  font-weight: var(--weight-medium);
+  line-height: var(--leading-normal);
+}
+
+.ds-timeline-day-items {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2);
+}
+
+.ds-date-badge {
+  display: inline-flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: var(--space-1);
+  width: 3.5rem;
+  height: 3.5rem;
+  border: 0;
+  border-radius: var(--radius-full);
+  background: var(--color-surface);
+  color: var(--color-text);
+}
+
+.ds-date-badge-weekday {
+  color: var(--color-text-muted);
+  font-size: var(--text-3xs);
+  font-weight: var(--weight-medium);
+  line-height: var(--leading-none);
+  text-transform: uppercase;
+}
+
+.ds-date-badge-day {
+  font-size: var(--text-lg);
+  font-weight: var(--weight-medium);
+  line-height: var(--leading-none);
+}
+
+.ds-date-badge[data-today] {
+  background: var(--color-surface-inverse);
+  color: var(--color-text-inverse);
+}
+
+.ds-date-badge[data-today] .ds-date-badge-weekday {
+  color: var(--color-text-inverse);
+}

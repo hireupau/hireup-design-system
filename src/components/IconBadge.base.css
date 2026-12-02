@@ -1,0 +1,15 @@
+/* A round box centring one icon. */
+:where(.ds-icon-badge) {
+  display: inline-grid;
+  flex: none;
+  place-items: center;
+  width: 3em;
+  height: 3em;
+  border: 1px solid GrayText;
+  border-radius: 50%;
+}
+
+:where(.ds-icon-badge[data-size='sm']) {
+  width: 2em;
+  height: 2em;
+}

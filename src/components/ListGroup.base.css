@@ -1,0 +1,38 @@
+/* A list of rows: leading visual, text, trailing action. */
+:where(.ds-list-group) {
+  margin: 0;
+  padding: 0;
+  border: 1px solid GrayText;
+  list-style: none;
+}
+
+:where(.ds-list-row) {
+  display: flex;
+  align-items: center;
+  gap: 1em;
+  padding: 1em;
+}
+
+:where(.ds-list-row + .ds-list-row) {
+  border-top: 1px solid GrayText;
+}
+
+:where(.ds-list-row-content) {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  gap: 0.25em;
+  min-width: 0;
+}
+
+:where(.ds-list-row-title, .ds-list-row-description) {
+  margin: 0;
+}
+
+:where(.ds-list-row-description) {
+  color: GrayText;
+}
+
+:where(.ds-list-row-leading, .ds-list-row-action) {
+  flex: none;
+}

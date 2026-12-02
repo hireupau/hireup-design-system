@@ -1,0 +1,50 @@
+/* Hireup switch: a 44 × 24 pill, accent when on, with a soft shadow on the thumb. */
+.ds-switch {
+  --switch-width: 2.75rem;
+  --switch-height: 1.5rem;
+  --switch-inset: 3px;
+
+  position: relative;
+  display: inline-flex;
+  flex-shrink: 0;
+  width: var(--switch-width);
+  height: var(--switch-height);
+  padding: var(--switch-inset);
+  background: var(--color-border);
+  border: 0;
+  border-radius: var(--radius-full);
+  cursor: pointer;
+  transition: background-color var(--duration-normal) var(--ease-out);
+}
+
+.ds-switch:hover,
+.ds-switch.is-hover {
+  background: var(--color-border-strong);
+}
+
+.ds-switch[data-checked] {
+  background: var(--color-surface-inverse);
+}
+
+.ds-switch[data-checked]:hover,
+.ds-switch[data-checked].is-hover {
+  background: var(--color-text);
+}
+
+.ds-switch[data-disabled] {
+  background: var(--color-surface-sunken);
+  cursor: not-allowed;
+}
+
+.ds-switch-thumb {
+  width: calc(var(--switch-height) - var(--switch-inset) * 2);
+  height: calc(var(--switch-height) - var(--switch-inset) * 2);
+  background: var(--color-surface);
+  border-radius: var(--radius-full);
+  box-shadow: 0 1px 3px rgb(19 27 57 / 0.2);
+  transition: transform var(--duration-normal) var(--ease-out);
+}
+
+.ds-switch-thumb[data-checked] {
+  transform: translateX(calc(var(--switch-width) - var(--switch-height)));
+}

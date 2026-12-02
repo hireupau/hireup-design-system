@@ -1,0 +1,13 @@
+:where(.ds-field) {
+  display: flex;
+  flex-direction: column;
+  gap: 0.25em;
+}
+
+:where(.ds-field-description) {
+  margin: 0;
+}
+
+:where(.ds-field-error) {
+  color: #c00;
+}

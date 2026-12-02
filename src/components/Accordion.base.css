@@ -1,0 +1,29 @@
+:where(.ds-accordion-header) {
+  margin: 0;
+}
+
+:where(.ds-accordion-trigger) {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  width: 100%;
+  text-align: left;
+}
+
+:where(.ds-accordion-chevron) {
+  flex-shrink: 0;
+}
+
+:where(.ds-accordion-trigger[data-panel-open] .ds-accordion-chevron) {
+  transform: rotate(180deg);
+}
+
+/* Base UI measures the panel; this makes open/close work. */
+:where(.ds-accordion-panel) {
+  height: var(--accordion-panel-height);
+  overflow: hidden;
+}
+
+:where(.ds-accordion-panel[data-starting-style], .ds-accordion-panel[data-ending-style]) {
+  height: 0;
+}

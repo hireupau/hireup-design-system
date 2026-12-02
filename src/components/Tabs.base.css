@@ -1,0 +1,21 @@
+/* The indicator follows the active tab via Base UI's --active-tab-* variables. */
+:where(.ds-tabs-list) {
+  position: relative;
+  display: flex;
+  gap: 0.25em;
+  border-bottom: 1px solid GrayText;
+}
+
+:where(.ds-tabs-indicator) {
+  position: absolute;
+  bottom: -1px;
+  left: var(--active-tab-left);
+  width: var(--active-tab-width);
+  height: 2px;
+  background: CanvasText;
+}
+
+:where(.ds-tabs-panel) {
+  padding: 1em 0;
+  outline: 0;
+}

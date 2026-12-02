@@ -1,0 +1,13 @@
+<!-- @dsCard group="Display" height=300 -->
+<!doctype html>
+<html>
+<head><meta charset="utf-8"><style>body{margin:0;background:var(--color-bg)} #root{padding:var(--space-4);display:flex;flex-wrap:wrap;align-items:center;gap:var(--space-3)} .col{display:flex;flex-direction:column;align-items:stretch;gap:var(--space-2);width:100%} .stack{width:100%;max-width:44rem}</style></head>
+<body>
+<div id="root"></div>
+<script>
+  var DS = window.{{namespace}}, h = React.createElement, F = React.Fragment;
+  var cal = h('svg', { width: 20, height: 20, viewBox: '0 0 24 24', fill: 'none', stroke: 'currentColor', strokeWidth: 1.75, strokeLinecap: 'round', strokeLinejoin: 'round', 'aria-hidden': true }, h('rect', { x: 3.5, y: 5, width: 17, height: 15.5, rx: 2 }), h('path', { d: 'M3.5 10h17M8 3v4M16 3v4' }));
+  ReactDOM.createRoot(document.getElementById('root')).render(h('div', { className: 'col', style: { maxWidth: '26rem', background: 'var(--color-surface)', padding: 'var(--space-6)' } }, h(DS.ProfileHeader, { initials: 'DL', title: 'Weekly outing with David', meta: ['Tue 7 Nov · 10am–2pm', 'Marrickville'], actions: h(DS.ActionLink, null, 'Message David') })));
+</script>
+</body>
+</html>

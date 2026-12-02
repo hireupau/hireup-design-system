@@ -1,0 +1,12 @@
+<!-- @dsCard group="Overlays" height=110 -->
+<!doctype html>
+<html>
+<head><meta charset="utf-8"><style>body{margin:0;background:var(--color-bg)} #root{padding:var(--space-4);display:flex;flex-wrap:wrap;align-items:center;gap:var(--space-3)} .col{display:flex;flex-direction:column;align-items:flex-start;gap:var(--space-3)} .stack{width:100%;max-width:20rem}</style></head>
+<body>
+<div id="root"></div>
+<script>
+  var DS = window.{{namespace}}, h = React.createElement, F = React.Fragment;
+  ReactDOM.createRoot(document.getElementById('root')).render(h(DS.TooltipProvider, null, h('div', { style: { paddingTop: 'var(--space-8)' } }, h(DS.Tooltip, { content: 'Copy link', open: true }, h(DS.Button, { variant: 'ghost' }, 'Share')))));
+</script>
+</body>
+</html>

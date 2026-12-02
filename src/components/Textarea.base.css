@@ -1,0 +1,6 @@
+/* Native <textarea>; the browser draws it. */
+:where(.ds-textarea) {
+  display: block;
+  width: 100%;
+  font: inherit;
+}

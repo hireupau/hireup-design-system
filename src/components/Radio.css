@@ -1,0 +1,52 @@
+.ds-radio-group {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2);
+}
+
+.ds-radio {
+  display: inline-flex;
+  flex-shrink: 0;
+  align-items: center;
+  justify-content: center;
+  width: 1.125rem;
+  height: 1.125rem;
+  padding: 0;
+  background: var(--color-surface);
+  border: var(--border-width) solid var(--color-border-strong);
+  border-radius: var(--radius-full);
+  cursor: inherit;
+  transition:
+    background-color var(--duration-fast) var(--ease-out),
+    border-color var(--duration-fast) var(--ease-out);
+}
+
+.ds-radio:hover,
+.ds-radio.is-hover {
+  border-color: var(--color-text-subtle);
+}
+
+.ds-radio[data-checked] {
+  background: var(--color-surface-inverse);
+  border-color: var(--color-surface-inverse);
+}
+
+.ds-radio[data-disabled] {
+  background: var(--color-surface-sunken);
+  border-color: var(--color-border);
+}
+
+.ds-radio-indicator {
+  width: 0.375rem;
+  height: 0.375rem;
+  border-radius: var(--radius-full);
+  background: var(--color-accent-text);
+}
+
+.ds-radio-indicator[data-unchecked] {
+  display: none;
+}
+
+.ds-radio[data-disabled] .ds-radio-indicator {
+  background: var(--color-text-disabled);
+}

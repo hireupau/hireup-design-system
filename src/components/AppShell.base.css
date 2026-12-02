@@ -1,0 +1,25 @@
+/* Nav on the left, a main column, the panel (if any) on the right. */
+:where(.ds-app-shell) {
+  display: grid;
+  grid-template-columns: auto 1fr auto;
+  gap: 1em;
+  min-height: 100vh;
+}
+
+:where(.ds-app-shell-main) {
+  min-width: 0;
+  max-width: 48em;
+  margin: 0 auto;
+  width: 100%;
+}
+
+:where(.ds-app-shell-fab) {
+  position: fixed;
+  right: 1em;
+  bottom: 1em;
+}
+
+/* The panel wrapper adds no box of its own; the panel stays the third column. */
+:where(.ds-app-shell-panel) {
+  display: contents;
+}

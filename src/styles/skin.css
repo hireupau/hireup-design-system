@@ -1,0 +1,47 @@
+/*
+ * Skins: the visual layer, loaded after every component's structural base.
+ * Managed by scripts/styling.mjs; edit with `npm run styling -- …`.
+ * A component listed here has its design in code; one that isn't shows the
+ * unstyled base.
+ */
+
+@import './global.css';
+@import '../components/ActionLink.css';
+@import '../components/AppShell.css';
+@import '../components/Avatar.css';
+@import '../components/BookingCard.css';
+@import '../components/Button.css';
+@import '../components/Calendar.css';
+@import '../components/Callout.css';
+@import '../components/Card.css';
+@import '../components/Checkbox.css';
+@import '../components/Chip.css';
+@import '../components/Details.css';
+@import '../components/Checklist.css';
+@import '../components/CloseButton.css';
+@import '../components/Dialog.css';
+@import '../components/EmptyState.css';
+@import '../components/Field.css';
+@import '../components/IconBadge.css';
+@import '../components/IconToggle.css';
+@import '../components/Input.css';
+@import '../components/ListGroup.css';
+@import '../components/NavRail.css';
+@import '../components/PillToggleGroup.css';
+@import '../components/Popover.css';
+@import '../components/ProfileCards.css';
+@import '../components/ProfileHeader.css';
+@import '../components/ProgressBar.css';
+@import '../components/PromptCard.css';
+@import '../components/Radio.css';
+@import '../components/SegmentedControl.css';
+@import '../components/Select.css';
+@import '../components/Sheet.css';
+@import '../components/SidePanel.css';
+@import '../components/Stat.css';
+@import '../components/Switch.css';
+@import '../components/Tag.css';
+@import '../components/Timeline.css';
+@import '../components/Toast.css';
+@import '../components/StepList.css';
+@import '../components/Textarea.css';

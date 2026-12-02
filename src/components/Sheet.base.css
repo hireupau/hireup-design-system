@@ -1,0 +1,23 @@
+:where(.ds-sheet-backdrop) {
+  position: fixed;
+  inset: 0;
+  z-index: 100;
+  background: rgb(0 0 0 / 0.4);
+}
+
+:where(.ds-sheet) {
+  position: fixed;
+  inset: 0;
+  z-index: 100;
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  background: Canvas;
+  color: CanvasText;
+}
+
+:where(.ds-sheet-close) {
+  position: fixed;
+  top: 1em;
+  right: 1em;
+  z-index: 1;
+}

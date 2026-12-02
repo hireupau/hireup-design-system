@@ -1,0 +1,50 @@
+/* A vertical list of icon-and-label items; the current one has aria-current="page". */
+:where(.ds-nav-rail) {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5em;
+  width: 5em;
+  padding: 0.5em;
+  border: 1px solid GrayText;
+}
+
+:where(.ds-nav-rail-list) {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5em;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+:where(.ds-nav-rail-item) {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.25em;
+  width: 100%;
+  padding: 0.5em 0;
+  border: 0;
+  background: none;
+  color: CanvasText;
+  font: inherit;
+  font-size: 0.75em;
+  text-decoration: none;
+  cursor: pointer;
+}
+
+:where(.ds-nav-rail-item[aria-current='page']) {
+  background: Highlight;
+  color: HighlightText;
+}
+
+:where(.ds-nav-rail-dot) {
+  position: absolute;
+  top: 0.25em;
+  right: 0.25em;
+  width: 0.5em;
+  height: 0.5em;
+  border-radius: 50%;
+  background: Mark;
+}

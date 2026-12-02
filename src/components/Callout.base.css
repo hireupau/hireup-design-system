@@ -1,0 +1,17 @@
+/* A box with a thick left edge: text, then an action. */
+:where(.ds-callout) {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 1em;
+  padding: 1em;
+  border-left: 3px solid CanvasText;
+}
+
+:where(.ds-callout-title, .ds-callout-description) {
+  margin: 0;
+}
+
+:where(.ds-callout-description) {
+  color: GrayText;
+}
