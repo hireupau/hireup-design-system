@@ -1,8 +1,0 @@
-/* A plain inline label. */
-:where(.ds-tag) {
-  display: inline-flex;
-  align-self: flex-start;
-  padding: 0.2em 0.4em;
-  border: 1px solid GrayText;
-  font-size: 0.85em;
-}
