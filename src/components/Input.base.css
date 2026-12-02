@@ -1,4 +1,0 @@
-/* Native <input>; the browser draws it. */
-:where(.ds-input) {
-  width: 100%;
-}
