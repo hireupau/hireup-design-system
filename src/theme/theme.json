@@ -41,9 +41,6 @@
     "shadow-sm": {
       "light": "0 2px 20px rgb(0 0 0 / 0.05)"
     },
-    "text-3xs": {
-      "light": "0.875rem"
-    },
     "text-xs": {
       "light": "0.875rem"
     },
