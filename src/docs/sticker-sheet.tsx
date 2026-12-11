@@ -157,7 +157,7 @@ function ColorTokens() {
 }
 
 function TypeTokens() {
-  const sizes = ['3xs', '2xs', 'xs', 'sm', 'md', 'lg', 'xl', '2xl', '3xl'];
+  const sizes = ['2xs', 'xs', 'sm', 'md', 'lg', 'xl', '2xl', '3xl'];
   const weights = ['regular', 'medium', 'semibold'];
   return (
     <Frame id="tokens-type" title="Tokens / Typography" note="Change the font family, sizes and weights.">

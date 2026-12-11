@@ -34,7 +34,6 @@
     "font-sans": "Inter, ui-sans-serif, system-ui, sans-serif",
     "font-heading": "'New Burns', Georgia, 'Times New Roman', serif",
     "font-mono": "ui-monospace, 'SF Mono', Menlo, Consolas, monospace",
-    "text-3xs": "0.875rem",
     "text-2xs": "0.6875rem",
     "text-xs": "0.875rem",
     "text-tag": "0.75rem",
@@ -128,7 +127,6 @@
     "font-sans": "Inter, ui-sans-serif, system-ui, sans-serif",
     "font-heading": "'New Burns', Georgia, 'Times New Roman', serif",
     "font-mono": "ui-monospace, 'SF Mono', Menlo, Consolas, monospace",
-    "text-3xs": "0.875rem",
     "text-2xs": "0.6875rem",
     "text-xs": "0.875rem",
     "text-tag": "0.75rem",
@@ -187,7 +185,7 @@
     "z-modal": "100",
     "z-toast": "200"
   },
-  "componentsHash": "2eaf2ff13f644df7",
-  "syncedAt": "2026-12-11T05:40:14.130Z",
+  "componentsHash": "14d16a2da17cd09d",
+  "syncedAt": "2026-12-11T05:52:37.829Z",
   "lastFrom": "code"
 }
