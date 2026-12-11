@@ -66,7 +66,7 @@
   --text-xl: 1.5rem;    /* 24px */
   --text-2xl: 2rem;     /* 32px */
   --text-3xl: 3.25rem;  /* 52px, display */
-  --text-4xl: 2.625rem; /* 42px, money figures (budget) */
+  --text-figure: 2.625rem; /* 42px, money figures (budget) */
 
   --leading-none: 1;
   --leading-snug: 1.2;

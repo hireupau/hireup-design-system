@@ -44,7 +44,6 @@
     "text-xl": "1.5rem",
     "text-2xl": "2rem",
     "text-3xl": "3.25rem",
-    "text-4xl": "2.625rem",
     "leading-none": "1",
     "leading-snug": "1.2",
     "leading-tight": "1.25",
@@ -139,7 +138,6 @@
     "text-xl": "1.5rem",
     "text-2xl": "2rem",
     "text-3xl": "3.25rem",
-    "text-4xl": "2.625rem",
     "leading-none": "1",
     "leading-snug": "1.2",
     "leading-tight": "1.25",
@@ -190,6 +188,6 @@
     "z-toast": "200"
   },
   "componentsHash": "2eaf2ff13f644df7",
-  "syncedAt": "2026-12-11T02:41:50.255Z",
+  "syncedAt": "2026-12-11T05:40:14.130Z",
   "lastFrom": "code"
 }
