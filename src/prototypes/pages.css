@@ -202,7 +202,7 @@ p {
   border-radius: var(--radius-full);
   background: var(--color-accent-subtle);
   color: var(--color-accent-subtle-text);
-  font-size: var(--text-3xs);
+  font-size: var(--text-xs);
   font-weight: var(--weight-semibold);
 }
 
@@ -3969,7 +3969,7 @@ p {
   border-radius: var(--radius-full);
   background: var(--color-surface-inverse);
   color: var(--color-text-inverse);
-  font-size: var(--text-3xs);
+  font-size: var(--text-xs);
   font-weight: var(--weight-semibold);
 }
 
@@ -5197,7 +5197,7 @@ p {
 
 .cd-legend small {
   color: var(--color-text-muted);
-  font-size: var(--text-3xs);
+  font-size: var(--text-xs);
 }
 
 .cd-dot {
@@ -5346,7 +5346,7 @@ p {
 .cd-page .cd-control,
 
 .cd-page .cd-legend small {
-  font-size: var(--text-3xs);
+  font-size: var(--text-xs);
 }
 
 .cd-page .cd-budget-left {
@@ -5357,7 +5357,7 @@ p {
 
 .cd-page .cd-budget-left strong {
   font-family: var(--font-sans);
-  font-size: var(--text-4xl);
+  font-size: var(--text-figure);
   font-weight: var(--weight-regular);
   letter-spacing: -0.03em;
 }

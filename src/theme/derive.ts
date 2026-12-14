@@ -247,7 +247,6 @@ export function derive(c: ThemeChoices): TokenSet {
     'font-sans': c.fontSans,
     'font-heading': c.fontHeading ?? c.fontSans,
     'font-mono': c.fontMono,
-    'text-3xs': rem(b - 4),
     'text-2xs': rem(b - 3),
     'text-xs': rem(b - 2),
     'text-sm': rem(b),

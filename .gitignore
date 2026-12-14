@@ -7,3 +7,6 @@ tsconfig.tsbuildinfo
 # Shots that failed the comparison; the baseline (light.png, dark.png) is committed.
 shots/current-*.png
 shots/diff-*.png
+
+# macOS
+.DS_Store
